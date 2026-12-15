@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="kt攝影作品集聯絡方式與客製化詢價表單 — 填寫委託類型、拍攝日期/地點、預算區間與備註，並查看世新大學周邊文教區位置與聯繫資訊。" />
+    <title>聯絡方式與詢價 | kt攝影作品集</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand-logo" href="./index.html">
+                <span class="brand-name">kt 攝影</span>
+                <span class="brand-sub">Editorial &amp; Film Stills</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"
+                aria-label="開啟導覽選單" data-menu-toggle>
+                <span class="menu-toggle-bar" aria-hidden="true"></span>
+                <span class="menu-toggle-bar" aria-hidden="true"></span>
+                <span class="menu-toggle-bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="主要導覽" data-nav-panel>
+                <ul class="nav-list">
+                    <li>
+                        <a class="nav-link" href="./index.html">首頁</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="./team.html">專業團隊</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="./services.html">服務項目</a>
+                    </li>
+                    <li>
+                        <a class="nav-link active" href="./contact.html" aria-current="page">聯絡方式</a>
+                    </li>
+                </ul>
+                <a class="btn btn-primary nav-cta" href="#inquiry-form-section">立即詢價</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- 1. 聯絡與詢價頁首區塊 -->
+        <section class="hero-section" aria-labelledby="contact-hero-heading">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-issue">INQUIRY &amp; LOCATION — KT PHOTOGRAPHY</span>
+                    <h1 class="hero-title" id="contact-hero-heading">填寫客製化詢價表單，確認檔期與方案</h1>
+                    <p class="hero-subtitle">
+                        請提供您的委託類型、預計拍攝日期與地點、預算區間及拍攝備註。kt 攝影將依據專案內容回覆檔期可行性、方案建議與報價說明。
+                    </p>
+
+                    <div class="hero-pillars" aria-label="諮詢重點提醒">
+                        <span class="pillar-tag">回覆時程：通常 1–2 個工作天</span>
+                        <span class="pillar-tag">支援活動 / 寫真 / 劇組側拍</span>
+                        <span class="pillar-tag">世新大學周邊文教區生活圈</span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#inquiry-form-section">前往客製化詢價表單</a>
+                        <a class="btn btn-ghost" href="#location-map-section">查看周邊地圖與聯繫方式</a>
+                    </div>
+                </div>
+
+                <figure class="hero-media">
+                    <img src="./assets/hero-editorial.jpg" alt="kt攝影作品集聯繫與預約主視覺畫面，深色雜誌風格光影呈現沉穩質感" />
+                    <figcaption class="hero-caption">
+                        Booking &amp; Consultation — 歡迎提前確認拍攝日期、場地條件與交件需求
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 2. 客製化詢價表單（核心轉換元件） -->
+        <section class="section" id="inquiry-form-section" aria-labelledby="inquiry-heading">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">CUSTOM INQUIRY FORM</p>
+                        <h2 class="section-title" id="inquiry-heading">客製化詢價表單</h2>
+                    </div>
+                    <p class="section-lead">
+                        標示「*」為必填欄位。送出後頁面將顯示確認摘要，方便您核對填寫資訊。
+                    </p>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-body">
+                        <form id="custom-inquiry-form" action="#" method="post" novalidate data-inquiry-form>
+                            <fieldset style="border: 0; margin: 0; padding: 0;">
+                                <legend class="section-kicker" style="margin-bottom: 1.25rem;">委託基本資訊與需求說明</legend>
+
+                                <div class="portfolio-grid">
+                                    <!-- 1. 姓名 / 單位（必填） -->
+                                    <div>
+                                        <label for="client-name"
+                                            style="display: block; margin-bottom: 0.5rem; font-size: var(--text-sm); font-weight: 500;">
+                                            姓名 / 單位 <span aria-hidden="true">*</span>
+                                        </label>
+                                        <input id="client-name" name="clientName" type="text" required
+                                            placeholder="例如：林小姐 / 某某公關或劇組名稱" data-field-label="姓名 / 單位"
+                                            style="width: 100%; padding: 0.8rem 1rem; background-color: var(--bg-primary); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm);" />
+                                        <p class="work-desc" data-error-for="client-name" role="alert"
+                                            aria-live="polite" style="margin-top: 0.35rem; color: #f29ca6;"></p>
+                                    </div>
+
+                                    <!-- 2. 聯絡方式（必填：Email、電話或 LINE ID 等） -->
+                                    <div>
+                                        <label for="client-contact"
+                                            style="display: block; margin-bottom: 0.5rem; font-size: var(--text-sm); font-weight: 500;">
+                                            聯絡方式（Email / 電話 / LINE ID） <span aria-hidden="true">*</span>
+                                        </label>
+                                        <input id="client-contact" name="clientContact" type="text" required
+                                            placeholder="例如：name@example.com、09xx-xxx-xxx 或 LINE ID"
+                                            data-field-label="聯絡方式"
+                                            style="width: 100%; padding: 0.8rem 1rem; background-color: var(--bg-primary); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm);" />
+                                        <p class="work-desc" data-error-for="client-contact" role="alert"
+                                            aria-live="polite" style="margin-top: 0.35rem; color: #f29ca6;"></p>
+                                    </div>
+
+                                    <!-- 3. 委託類型下拉選單（必填） -->
+                                    <div>
+                                        <label for="project-type"
+                                            style="display: block; margin-bottom: 0.5rem; font-size: var(--text-sm); font-weight: 500;">
+                                            委託類型 <span aria-hidden="true">*</span>
+                                        </label>
+                                        <select id="project-type" name="projectType" required data-field-label="委託類型"
+                                            style="width: 100%; padding: 0.8rem 1rem; background-color: var(--bg-primary); border: 1px solid var
