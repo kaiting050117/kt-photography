@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="KT.jpg 作品集聯絡方式與客製化詢價表單 — 填寫委託類型、拍攝日期/地點、預算區間與備註，並查看世新大學周邊文教區位置與聯繫資訊。" />
-    <title>聯絡方式與詢價 | KT.jpg 作品集</title>
+    <meta name="description" content="KT.jpg 聯絡方式 — Instagram 私訊、Email、LINE ID 與線上問題詢問及回覆框。" />
+    <title>contact | KT.jpg</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -45,81 +45,163 @@
                         <a class="nav-link active" href="./contact.html" aria-current="page">contact</a>
                     </li>
                 </ul>
-                <a class="btn btn-primary nav-cta" href="#inquiry-form-section">reserve</a>
+                <a class="btn btn-primary nav-cta" href="./reserve.html">reserve</a>
             </nav>
         </div>
     </header>
 
     <main id="main-content">
-        <!-- 1. 聯絡與詢價頁首區塊 -->
-        <section class="hero-section" aria-labelledby="contact-hero-heading">
+        <!-- 1. 聯絡方式頁首區塊 -->
+        <section class="hero-section" aria-labelledby="contact-hero-heading"
+            style="background-image: url('./images/0037_1.jpg');">
             <div class="container hero-grid">
                 <div class="hero-content">
-                    <span class="hero-issue">Get in Touch</span>
-                    <h1 class="hero-title" id="contact-hero-heading">預約與詢價</h1>
+                    <span class="hero-issue">GET IN TOUCH</span>
+                    <h1 class="hero-title" id="contact-hero-heading">聯絡方式</h1>
                     <p class="hero-subtitle">
-                        留下類型、日期與地點，通常 1–2 天內回覆。
+                        有任何拍攝疑問歡迎直接聯繫，或於下方詢問框留言。如需正式預約報價，請前往 reserve 填寫詢價表單。
                     </p>
 
                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="#inquiry-form-section">填寫表單</a>
+                        <a class="btn btn-primary" href="#qa-board-section">前往詢問框</a>
+                        <a class="btn btn-ghost" href="./reserve.html">正式詢價表單</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 2. 客製化詢價表單（核心轉換元件） -->
-        <section class="section" id="inquiry-form-section" aria-labelledby="inquiry-heading">
+        <!-- 2. 直接聯繫資訊 -->
+        <section class="section" id="contact-info-section" aria-labelledby="contact-info-heading">
             <div class="container">
                 <div class="section-header">
                     <div>
-                        <p class="section-kicker">PROJECT BRIEF</p>
-                        <h2 class="section-title" id="inquiry-heading">詢價表單</h2>
+                        <p class="section-kicker">DIRECT CONTACT</p>
+                        <h2 class="section-title" id="contact-info-heading">聯繫管道</h2>
                     </div>
-                    <p class="section-lead">
-                        「*」必填，送出後可核對摘要。
+                </div>
+
+                <div class="contact-grid">
+                    <article class="contact-card">
+                        <span class="contact-label">INSTAGRAM</span>
+                        <p class="contact-value">
+                            <a href="https://www.instagram.com/_k._5.1t/" target="_blank" rel="noopener noreferrer">Instagram＠ _k._5.1t</a>
+                        </p>
+                        <div class="contact-actions">
+                            <button class="btn btn-ghost btn-sm" type="button" data-copy-text="_k._5.1t">
+                                複製 IG 帳號
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="contact-card">
+                        <span class="contact-label">EMAIL</span>
+                        <p class="contact-value">
+                            <a href="mailto:kaiting050117@gmail.com">kaiting050117@gmail.com</a>
+                        </p>
+                        <div class="contact-actions">
+                            <button class="btn btn-ghost btn-sm" type="button" data-copy-text="kaiting050117@gmail.com">
+                                複製 Email
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="contact-card">
+                        <span class="contact-label">LINE</span>
+                        <p class="contact-value">Line ID:mandy940501</p>
+                        <div class="contact-actions">
+                            <button class="btn btn-ghost btn-sm" type="button" data-copy-text="mandy940501">
+                                複製 LINE ID
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 問題詢問與回覆框 -->
+        <section class="section" id="qa-board-section" aria-labelledby="qa-board-heading">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">Q&amp;A MESSAGE BOX</p>
+                        <h2 class="section-title" id="qa-board-heading">問題詢問與回覆</h2>
+                    </div>
+                </div>
+
+                <div class="qa-shell">
+                    <div class="qa-panel">
+                        <form id="qa-question-form" novalidate data-qa-form>
+                            <fieldset class="form-fieldset">
+                                <legend class="form-legend">提出問題</legend>
+
+                                <div class="form-group" style="margin-bottom: 1rem;">
+                                    <label class="form-label" for="qa-name">
+                                        稱呼 <span class="form-required" aria-hidden="true">*</span>
+                                    </label>
+                                    <input class="form-control" id="qa-name" name="qaName" type="text" required
+                                        placeholder="例如：陳小姐 / 王同學" />
+                                    <p class="form-error" data-error-for="qa-name" role="alert"></p>
+                                </div>
+
+                                <div class="form-group" style="margin-bottom: 1rem;">
+                                    <label class="form-label" for="qa-contact">
+                                        Email 或 LINE ID（選填）
+                                    </label>
+                                    <input class="form-control" id="qa-contact" name="qaContact" type="text"
+                                        placeholder="方便後續補充聯繫" />
+                                </div>
+
+                                <div class="form-group" style="margin-bottom: 1.25rem;">
+                                    <label class="form-label" for="qa-question">
+                                        想詢問的問題 <span class="form-required" aria-hidden="true">*</span>
+                                    </label>
+                                    <textarea class="form-control form-textarea" id="qa-question" name="qaQuestion"
+                                        required placeholder="例如：外縣市車馬費如何計算？活動結束後大概幾天會收到雲端連結？"></textarea>
+                                    <p class="form-error" data-error-for="qa-question" role="alert"></p>
+                                </div>
+
+                                <button class="btn btn-primary" type="submit">送出提問</button>
+                                <p class="qa-inline-feedback" data-qa-feedback aria-live="polite"></p>
+                                <p class="qa-note">
+                                    ※ 目前此詢問框採瀏覽器本機暫存（localStorage），尚未串接後端資料庫；如需跨裝置即時回覆，歡迎同時透過上方 Instagram、Email 或 LINE 聯繫。
+                                </p>
+                            </fieldset>
+                        </form>
+                    </div>
+
+                    <div class="qa-thread-list" data-qa-list aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand-logo" href="./index.html">
+                        <span class="brand-name">KT.jpg</span>
+                        <span class="brand-sub">Photography Archive</span>
+                    </a>
+                    <p class="footer-brand-desc">
+                        攝影服務，歡迎詢問
                     </p>
                 </div>
 
-                <div class="work-card">
-                    <div class="work-body">
-                        <form id="custom-inquiry-form" action="#" method="post" novalidate data-inquiry-form>
-                            <fieldset style="border: 0; margin: 0; padding: 0;">
-                                <legend class="section-kicker" style="margin-bottom: 1.25rem;">委託基本資訊與需求說明</legend>
+                <div>
+                    <h2 class="footer-heading">委託與聯繫</h2>
+                    <ul class="footer-links">
+                        <li><a href="mailto:kaiting050117@gmail.com">kaiting050117@gmail.com</a></li>
+                        <li><span>服務地區：台灣各地（可依專案協調）</span></li>
+                    </ul>
+                </div>
+            </div>
 
-                                <div class="portfolio-grid">
-                                    <!-- 1. 姓名 / 單位（必填） -->
-                                    <div>
-                                        <label for="client-name"
-                                            style="display: block; margin-bottom: 0.5rem; font-size: var(--text-sm); font-weight: 500;">
-                                            姓名 / 單位 <span aria-hidden="true">*</span>
-                                        </label>
-                                        <input id="client-name" name="clientName" type="text" required
-                                            placeholder="例如：林小姐 / 某某公關或劇組名稱" data-field-label="姓名 / 單位"
-                                            style="width: 100%; padding: 0.8rem 1rem; background-color: var(--bg-primary); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm);" />
-                                        <p class="work-desc" data-error-for="client-name" role="alert"
-                                            aria-live="polite" style="margin-top: 0.35rem; color: #f29ca6;"></p>
-                                    </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 KT.jpg 作品集. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 
-                                    <!-- 2. 聯絡方式（必填：Email、電話或 LINE ID 等） -->
-                                    <div>
-                                        <label for="client-contact"
-                                            style="display: block; margin-bottom: 0.5rem; font-size: var(--text-sm); font-weight: 500;">
-                                            聯絡方式（Email / 電話 / LINE ID） <span aria-hidden="true">*</span>
-                                        </label>
-                                        <input id="client-contact" name="clientContact" type="text" required
-                                            placeholder="例如：name@example.com、09xx-xxx-xxx 或 LINE ID"
-                                            data-field-label="聯絡方式"
-                                            style="width: 100%; padding: 0.8rem 1rem; background-color: var(--bg-primary); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm);" />
-                                        <p class="work-desc" data-error-for="client-contact" role="alert"
-                                            aria-live="polite" style="margin-top: 0.35rem; color: #f29ca6;"></p>
-                                    </div>
-
-                                    <!-- 3. 委託類型下拉選單（必填） -->
-                                    <div>
-                                        <label for="project-type"
-                                            style="display: block; margin-bottom: 0.5rem; font-size: var(--text-sm); font-weight: 500;">
-                                            委託類型 <span aria-hidden="true">*</span>
-                                        </label>
-                                        <select id="project-type" name="projectType" required data-field-label="委託類型"
-                                            style="width: 100%; padding: 0.8rem 1rem; background-color: var(--bg-primary); border: 1px solid var
+</html>

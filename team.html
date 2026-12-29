@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="KT.jpg 作品集 — 主力承接活動紀錄、情侶/個人寫真與劇組劇照側拍，兼顧形象照與婚禮攝影，提供明確報價與準時交件。" />
+    <meta name="description" content="KT.jpg 作品集 — 主力承接活動紀錄、情侶/個人寫真與劇組劇照側拍，兼顧形象照與婚禮攝影。" />
     <title>portfolio | KT.jpg</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -45,14 +45,15 @@
                         <a class="nav-link" href="./contact.html">contact</a>
                     </li>
                 </ul>
-                <a class="btn btn-primary nav-cta" href="./contact.html">reserve</a>
+                <a class="btn btn-primary nav-cta" href="./reserve.html">reserve</a>
             </nav>
         </div>
     </header>
 
     <main id="main-content">
         <!-- 1. 雜誌風主視覺 Hero 區塊 -->
-        <section class="hero-section" aria-labelledby="hero-heading">
+        <section class="hero-section" aria-labelledby="hero-heading"
+            style="background-image: url('./images/000002180012%202.JPEG');">
             <div class="container hero-grid">
                 <div class="hero-content">
                     <span class="hero-issue">VISUAL</span>
@@ -73,144 +74,136 @@
                         <p class="section-kicker">CURATED FRAMES</p>
                         <h2 class="section-title" id="works-heading">精選作品集</h2>
                     </div>
-                    <p class="section-lead">
-                        點分類看不同題材的照片。
-                    </p>
                 </div>
 
                 <div class="filter-bar" role="group" aria-label="依類別篩選精選作品">
-                    <button class="filter-btn is-active" type="button" data-filter-category="all" aria-pressed="true">
-                        全部作品
-                    </button>
-                    <button class="filter-btn" type="button" data-filter-category="event" aria-pressed="false">
+                    <button class="filter-btn is-active" type="button" data-filter-category="event" aria-pressed="true">
                         活動紀錄
                     </button>
                     <button class="filter-btn" type="button" data-filter-category="portrait" aria-pressed="false">
-                        情侶 / 個人寫真
+                        情侶/個人寫真
                     </button>
                     <button class="filter-btn" type="button" data-filter-category="film" aria-pressed="false">
-                        劇組劇照側拍
+                        劇組劇照/側拍
                     </button>
                 </div>
 
-                <div class="portfolio-grid" id="portfolio-grid">
-                    <article class="work-card" data-category="event">
-                        <figure class="work-media">
-                            <img src="./assets/work-event-01.jpg" alt="品牌發表會與論壇活動現場紀錄照片，捕捉講者神情、舞台燈光與觀眾互動瞬間" />
-                        </figure>
+                <div class="portfolio-grid" id="portfolio-grid" data-portfolio-root>
+                    <button class="work-card work-card--clickable" type="button" data-category="event" data-group-id="school-club">
+                        <div class="work-media">
+                            <div class="work-cover-placeholder work-cover-placeholder--list">
+                                <span class="work-cover-code">EVENT 01・3 個項目</span>
+                                <ul class="work-cover-list">
+                                    <li>世新熱舞社嗜酒杯側拍</li>
+                                    <li>世新公廣系畢製《第十二臺》形象片</li>
+                                    <li>世新廣電113宿營</li>
+                                </ul>
+                            </div>
+                        </div>
                         <div class="work-body">
                             <span class="work-category">活動紀錄</span>
-                            <h3 class="work-title">品牌發表與論壇</h3>
+                            <h3 class="work-title">學校社團紀錄</h3>
+                            <span class="work-meta-action">點擊查看項目 →</span>
                         </div>
-                    </article>
+                    </button>
 
-                    <article class="work-card" data-category="event">
-                        <figure class="work-media">
-                            <img src="./assets/work-event-02.jpg" alt="校園與畢業製作展演活動側拍畫面，記錄創作者籌備與現場展演氛圍" />
-                        </figure>
+                    <button class="work-card work-card--clickable" type="button" data-category="event" data-group-id="commercial">
+                        <div class="work-media">
+                            <div class="work-cover-placeholder work-cover-placeholder--list work-cover-placeholder--has-bg"
+                                style="--cover-bg: url('./images/DSC06124.JPG');">
+                                <span class="work-cover-code">EVENT 02・4 個項目</span>
+                                <ul class="work-cover-list">
+                                    <li>阮劇團 「癡情工會帽」 商品宣傳</li>
+                                    <li>2026 「嘉義市街舞首都」活動紀錄</li>
+                                    <li>2026 白水設計｜咱來散步・LIVE 開講</li>
+                                    <li>「嘉義二地居」宣傳片訪談拍攝</li>
+                                </ul>
+                            </div>
+                        </div>
                         <div class="work-body">
                             <span class="work-category">活動紀錄</span>
-                            <h3 class="work-title">畢製展演與校園活動</h3>
+                            <h3 class="work-title">商案平面攝影</h3>
+                            <span class="work-meta-action">點擊查看項目 →</span>
                         </div>
-                    </article>
+                    </button>
 
-                    <article class="work-card" data-category="portrait">
-                        <figure class="work-media">
-                            <img src="./assets/work-portrait-01.jpg" alt="高冷雜誌感個人寫真肖像，自然光影搭配克制色調突顯個人神態與質感" />
-                        </figure>
+                    <button class="work-card work-card--clickable work-card--compact is-hidden" type="button" data-category="portrait" data-group-id="solo-portrait">
                         <div class="work-body">
-                            <span class="work-category">情侶 / 個人寫真</span>
+                            <span class="work-category">情侶/個人寫真</span>
                             <h3 class="work-title">個人寫真</h3>
+                            <span class="work-meta-action">點擊查看 5 張照片 →</span>
                         </div>
-                    </article>
+                    </button>
 
-                    <article class="work-card" data-category="portrait">
-                        <figure class="work-media">
-                            <img src="./assets/work-portrait-02.jpg" alt="情侶日常紀念寫真畫面，在低干擾拍攝氛圍中呈現兩人互動與呼吸感" />
-                        </figure>
+                    <button class="work-card work-card--clickable work-card--compact is-hidden" type="button" data-category="portrait" data-group-id="couple-portrait">
                         <div class="work-body">
-                            <span class="work-category">情侶 / 個人寫真</span>
+                            <span class="work-category">情侶/個人寫真</span>
                             <h3 class="work-title">情侶日常寫真</h3>
+                            <span class="work-meta-action">點擊查看 5 張照片 →</span>
                         </div>
-                    </article>
+                    </button>
 
-                    <article class="work-card" data-category="film">
-                        <figure class="work-media">
-                            <img src="./assets/work-film-01.jpg" alt="影視劇組拍攝現場劇照，捕捉演員表演張力與現場燈光布景氛圍" />
-                        </figure>
+                    <button class="work-card work-card--clickable is-hidden" type="button" data-category="film" data-group-id="film-stills">
+                        <div class="work-media">
+                            <div class="work-cover-placeholder work-cover-placeholder--list">
+                                <span class="work-cover-code">FILM 01・5 個項目</span>
+                                <ul class="work-cover-list">
+                                    <li>《小日子》劇照</li>
+                                    <li>《幸福了，然後呢？》劇照</li>
+                                    <li>《莉可麗絲》劇照</li>
+                                    <li>《Z世代交戰守則》劇照</li>
+                                    <li>《牛仔俱樂部》劇照</li>
+                                </ul>
+                            </div>
+                        </div>
                         <div class="work-body">
-                            <span class="work-category">劇組劇照側拍</span>
+                            <span class="work-category">劇組劇照/側拍</span>
                             <h3 class="work-title">劇組現場劇照</h3>
+                            <span class="work-meta-action">點擊查看項目 →</span>
                         </div>
-                    </article>
+                    </button>
 
-                    <article class="work-card" data-category="film">
-                        <figure class="work-media">
-                            <img src="./assets/work-film-02.jpg" alt="劇組幕後工作花絮側拍畫面，記錄導演、攝影指導與製片團隊協作現場" />
-                        </figure>
+                    <button class="work-card work-card--clickable is-hidden" type="button" data-category="film" data-group-id="film-bts">
+                        <div class="work-media">
+                            <div class="work-cover-placeholder work-cover-placeholder--list">
+                                <span class="work-cover-code">FILM 02・5 個項目</span>
+                                <ul class="work-cover-list">
+                                    <li>《小日子》側拍</li>
+                                    <li>《幸福了，然後呢？》側拍</li>
+                                    <li>《莉可麗絲》側拍</li>
+                                    <li>《Z世代交戰守則》側拍</li>
+                                    <li>《牛仔俱樂部》側拍</li>
+                                </ul>
+                            </div>
+                        </div>
                         <div class="work-body">
-                            <span class="work-category">劇組劇照側拍</span>
+                            <span class="work-category">劇組劇照/側拍</span>
                             <h3 class="work-title">幕後花絮側拍</h3>
+                            <span class="work-meta-action">點擊查看項目 →</span>
                         </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. 交件與服務亮點區塊 -->
-        <section class="section" id="service-highlights" aria-labelledby="highlights-heading">
-            <div class="container">
-                <div class="section-header">
-                    <div>
-                        <p class="section-kicker">THE STANDARD</p>
-                        <h2 class="section-title" id="highlights-heading">合作方式</h2>
-                    </div>
+                    </button>
                 </div>
 
-                <div class="highlights-grid">
-                    <article class="highlight-card">
-                        <span class="highlight-num">01 / ON SCHEDULE</span>
-                        <h3 class="highlight-title">先講好交片日期</h3>
-                        <p class="highlight-text">
-                            急件或活動新聞稿可先約定快傳。
-                        </p>
-                    </article>
-
-                    <article class="highlight-card">
-                        <span class="highlight-num">02 / TONE &amp; TEXTURE</span>
-                        <h3 class="highlight-title">自然調色</h3>
-                        <p class="highlight-text">
-                            保留皮膚紋理跟原本神情，不過度修圖。
-                        </p>
-                    </article>
-
-                    <article class="highlight-card">
-                        <span class="highlight-num">03 / CLEAR RATES</span>
-                        <h3 class="highlight-title">報價事先說清楚</h3>
-                        <p class="highlight-text">
-                            時數、班次、精修張數與車馬費開拍前確認。
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. 導向詢價 CTA 區塊 -->
-        <section class="cta-section" aria-labelledby="cta-heading">
-            <div class="container">
-                <div class="cta-box">
-                    <div>
-                        <p class="section-kicker">RESERVATIONS</p>
-                        <h2 class="cta-title" id="cta-heading">有想拍的嗎？</h2>
-                        <p class="cta-desc">
-                            留下拍攝類型、日期跟地點，確認檔期後回覆報價。
-                        </p>
-                    </div>
-                    <a class="btn btn-primary" href="./contact.html">詢價表單</a>
-                </div>
+                <!-- 第二層（小項目清單）與第三層（5 張照片相簿） -->
+                <div class="portfolio-detail" data-portfolio-detail hidden aria-live="polite"></div>
             </div>
         </section>
     </main>
+
+    <!-- 照片燈箱 -->
+    <div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="照片放大檢視">
+        <div class="lightbox-inner">
+            <img class="lightbox-img" data-lightbox-img src="" alt="" />
+            <div class="lightbox-bar">
+                <span data-lightbox-caption></span>
+                <div class="lightbox-actions">
+                    <button class="btn btn-ghost btn-sm" type="button" data-lightbox-prev>上一張</button>
+                    <button class="btn btn-ghost btn-sm" type="button" data-lightbox-next>下一張</button>
+                    <button class="btn btn-primary btn-sm" type="button" data-lightbox-close>關閉</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <footer class="site-footer">
         <div class="container">
@@ -221,25 +214,14 @@
                         <span class="brand-sub">Photography Archive</span>
                     </a>
                     <p class="footer-brand-desc">
-                        主力承接活動紀錄、情侶/個人寫真與劇組劇照側拍，並提供形象照與婚禮攝影服務。
+                        攝影服務，歡迎詢問
                     </p>
-                </div>
-
-                <div>
-                    <h2 class="footer-heading">頁面導覽</h2>
-                    <ul class="footer-links">
-                        <li><a href="./index.html">introduction（index.html）</a></li>
-                        <li><a href="./team.html">portfolio（team.html）</a></li>
-                        <li><a href="./services.html">services（services.html）</a></li>
-                        <li><a href="./contact.html">contact（contact.html）</a></li>
-                    </ul>
                 </div>
 
                 <div>
                     <h2 class="footer-heading">委託與聯繫</h2>
                     <ul class="footer-links">
-                        <li><a href="./contact.html">前往客製化詢價表單</a></li>
-                        <li><a href="mailto:hello@ktphotography.example">hello@ktphotography.example</a></li>
+                        <li><a href="mailto:kaiting050117@gmail.com">kaiting050117@gmail.com</a></li>
                         <li><span>服務地區：台灣各地（可依專案協調）</span></li>
                     </ul>
                 </div>
@@ -247,7 +229,6 @@
 
             <div class="footer-bottom">
                 <span>&copy; 2026 KT.jpg 作品集. All rights reserved.</span>
-                <span>純原生 HTML5 / CSS3 / Vanilla JS 建置</span>
             </div>
         </div>
     </footer>

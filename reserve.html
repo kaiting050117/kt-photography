@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="KT.jpg 預約與客製化詢價表單 — 明確說明雲端交件、急件加價與開拍前報價確認等合作細節。" />
+    <title>reserve | KT.jpg</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand-logo" href="./index.html">
+                <span class="brand-name">KT.jpg</span>
+                <span class="brand-sub">Photography Archive</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"
+                aria-label="開啟導覽選單" data-menu-toggle>
+                <span class="menu-toggle-bar" aria-hidden="true"></span>
+                <span class="menu-toggle-bar" aria-hidden="true"></span>
+                <span class="menu-toggle-bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="主要導覽" data-nav-panel>
+                <ul class="nav-list">
+                    <li>
+                        <a class="nav-link" href="./index.html">introduction</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="./team.html">portfolio</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="./services.html">services</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="./contact.html">contact</a>
+                    </li>
+                </ul>
+                <a class="btn btn-primary nav-cta active" href="./reserve.html" aria-current="page">reserve</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- 1. 預約與詢價頁首 -->
+        <section class="hero-section" aria-labelledby="reserve-hero-heading"
+            style="background-image: url('./images/202202780003.JPEG');">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-issue">RESERVE &amp; INQUIRY</span>
+                    <h1 class="hero-title" id="reserve-hero-heading">預約詢價表單</h1>
+                    <p class="hero-subtitle">
+                        填寫拍攝細節後，確認檔期與報價細節再安排合作。
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#inquiry-form-section">開始填寫表單</a>
+                        <a class="btn btn-ghost" href="#booking-terms">查看交件與報價須知</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 預約流程 -->
+        <section class="section" id="booking-flow" aria-labelledby="booking-flow-heading">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">BOOKING FLOW</p>
+                        <h2 class="section-title" id="booking-flow-heading">預約流程</h2>
+                    </div>
+                </div>
+
+                <ol class="flow-steps">
+                    <li class="flow-step">
+                        <span class="flow-num">01</span>
+                        <span class="flow-label">填詢價表單</span>
+                        <p class="flow-desc">告訴我們拍攝類型、日期與地點。</p>
+                    </li>
+                    <li class="flow-step">
+                        <span class="flow-num">02</span>
+                        <span class="flow-label">三日內付訂金</span>
+                        <p class="flow-desc">匯款後告知帳號後五碼，完成預約；訂金不退費，可於期限內改期。</p>
+                    </li>
+                    <li class="flow-step">
+                        <span class="flow-num">03</span>
+                        <span class="flow-label">討論與拍攝</span>
+                        <p class="flow-desc">攝影師加 LINE 討論內容與風格，當天準時到場拍攝。</p>
+                    </li>
+                    <li class="flow-step">
+                        <span class="flow-num">04</span>
+                        <span class="flow-label">挑片／雲端交件</span>
+                        <p class="flow-desc">確認修片內容，精修後線上雲端交件。</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 3. 交件、急件與報價須知 -->
+        <section class="section" id="booking-terms" aria-labelledby="terms-heading">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">TERMS &amp; DELIVERY</p>
+                        <h2 class="section-title" id="terms-heading">交件與報價須知</h2>
+                    </div>
+                    <p class="section-lead">
+                        填寫詢價單前請先閱讀以下重點，確保雙方對費用與交件時程都有清楚共識。
+                    </p>
+                </div>
+
+                <div class="terms-grid">
+                    <article class="term-card">
+                        <h3 class="term-title">雲端交件</h3>
+                        <p class="term-desc">
+                            成片統一以雲端連結交付高解析 JPG 檔案（預設不提供 RAW 原檔）。實際交件天數與雲端連結保留期限，會於開拍前明確約定，請於期限內完成下載備份。
+                        </p>
+                    </article>
+
+                    <article class="term-card">
+                        <h3 class="term-title">急件加價</h3>
+                        <p class="term-desc">
+                            若有活動當日快傳、隔日新聞稿搶先釋出或提前交件需求，將視張數與急迫程度酌收急件加價費用。請於下方表單選擇「急件需求」，報價時一併列出。
+                        </p>
+                    </article>
+
+                    <article class="term-card">
+                        <h3 class="term-title">報價事先談清楚</h3>
+                        <p class="term-desc">
+                            拍攝時數／班次、精修或調色張數、跨縣市車馬費與住宿費、超時費用及急件加價，皆於開拍前明確報價並經雙方確認，絕不於拍攝後臨時加收未約定項目。
+                        </p>
+                    </article>
+
+                    <article class="term-card">
+                        <h3 class="term-title">調色與修圖範圍</h3>
+                        <p class="term-desc">
+                            全數交付照片皆進行整組統一自然調色，保留真實膚質與現場光影；若有額外精修、去背或特殊合成需求，請先於備註說明以利事前評估。
+                        </p>
+                    </article>
+
+                    <article class="term-card">
+                        <h3 class="term-title">檔期確認與異動</h3>
+                        <p class="term-desc">
+                            送出表單僅為初步詢價，檔期與總價確認無誤（視專案約定訂金）後始完成預約。若遇天候或突發狀況需改期／取消，請提前聯繫協調。
+                        </p>
+                    </article>
+
+                    <article class="term-card">
+                        <h3 class="term-title">純疑問溝通</h3>
+                        <p class="term-desc">
+                            如果還在評估階段、尚未確定拍攝日期或預算，也可以先到 <a href="./contact.html" style="text-decoration: underline; text-underline-offset: 4px;">contact 頁面</a> 透過 Instagram、Email、LINE 或詢問框討論。
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 客製化詢價表單 -->
+        <section class="section" id="inquiry-form-section" aria-labelledby="inquiry-heading">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">PROJECT BRIEF</p>
+                        <h2 class="section-title" id="inquiry-heading">詢價表單</h2>
+                    </div>
+                    <p class="section-lead">
+                        標示「*」為必填欄位。送出後會產生完整摘要，可一鍵複製或開啟 Email 寄送給我。
+                    </p>
+                </div>
+
+                <div class="form-card">
+                    <form id="custom-inquiry-form" novalidate data-inquiry-form>
+                        <!-- 區塊 A：基本聯絡資訊 -->
+                        <fieldset class="form-fieldset">
+                            <legend class="form-legend">01 / 基本聯絡資訊</legend>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label class="form-label" for="client-name">
+                                        姓名 / 單位 <span class="form-required" aria-hidden="true">*</span>
+                                    </label>
+                                    <input class="form-control" id="client-name" name="clientName" type="text" required
+                                        placeholder="例如：林小姐 / 劇組或活動單位名稱" data-field-label="姓名 / 單位" />
+                                    <p class="form-error" data-error-for="client-name" role="alert"></p>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="client-email">
+                                        Email <span class="form-required" aria-hidden="true">*</span>
+                                    </label>
+                                    <input class="form-control" id="client-email" name="clientEmail" type="email"
+                                        required placeholder="name@example.com" data-field-label="Email" />
+                                    <p class="form-error" data-error-for="client-email" role="alert"></p>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="client-phone">聯絡電話 / 手機</label>
+                                    <input class="form-control" id="client-phone" name="clientPhone" type="tel"
+                                        placeholder="例如：09xx-xxx-xxx" />
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="client-social">LINE ID / Instagram</label>
+                                    <input class="form-control" id="client-social" name="clientSocial" type="text"
+                                        placeholder="方便後續即時聯繫對稿" />
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label class="form-label" for="preferred-contact">偏好聯繫方式</label>
+                                    <select class="form-control" id="preferred-contact" name="preferredContact">
+                                        <option value="Email">Email</option>
+                                        <option value="LINE">LINE</option>
+                                        <option value="電話">電話</option>
+                                        <option value="Instagram 私訊">Instagram 私訊</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- 區塊 B：拍攝專案資訊 -->
+                        <fieldset class="form-fieldset">
+                            <legend class="form-legend">02 / 拍攝專案資訊</legend>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label class="form-label" for="project-type">
+                                        委託類型 <span class="form-required" aria-hidden="true">*</span>
+                                    </label>
+                                    <select class="form-control" id="project-type" name="projectType" required
+                                        data-field-label="委託類型">
+                                        <option value="">請選擇拍攝類型</option>
+                                        <option value="活動紀錄">活動紀錄</option>
+                                        <option value="情侶寫真">情侶寫真</option>
+                                        <option value="個人寫真">個人寫真</option>
+                                        <option value="劇組劇照側拍">劇組劇照側拍</option>
+                                        <option value="形象照">形象照</option>
+                                        <option value="婚禮攝影">婚禮攝影</option>
+                                        <option value="畢製 / 校園活動">畢製 / 校園活動</option>
+                                        <option value="其他客製需求">其他客製需求</option>
+                                    </select>
+                                    <p class="form-error" data-error-for="project-type" role="alert"></p>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="shoot-date">預計拍攝日期</label>
+                                    <input class="form-control" id="shoot-date" name="shootDate" type="date" />
+                                    <p class="form-hint">若日期尚未確定，可留空並於備註說明預計月份。</p>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="shoot-duration">預計拍攝時長 / 班次</label>
+                                    <select class="form-control" id="shoot-duration" name="shootDuration">
+                                        <option value="尚未確定">尚未確定</option>
+                                        <option value="2 小時以內">2 小時以內</option>
+                                        <option value="2–4 小時（半日）">2–4 小時（半日）</option>
+                                        <option value="4–8 小時（全日）">4–8 小時（全日）</option>
+                                        <option value="多日專案 / 連拍">多日專案 / 連拍</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="shoot-location">
+                                        拍攝地點 / 縣市 <span class="form-required" aria-hidden="true">*</span>
+                                    </label>
+                                    <input class="form-control" id="shoot-location" name="shootLocation" type="text"
+                                        required placeholder="例如：台北市文山區 / 嘉義市 / 棚拍"
+                                        data-field-label="拍攝地點 / 縣市" />
+                                    <p class="form-error" data-error-for="shoot-location" role="alert"></p>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="venue-type">場地類型</label>
+                                    <select class="form-control" id="venue-type" name="venueType">
+                                        <option value="尚未確定">尚未確定</option>
+                                        <option value="室內">室內</option>
+                                        <option value="戶外">戶外</option>
+                                        <option value="棚拍">棚拍</option>
+                                        <option value="室內＋戶外">室內＋戶外</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="shoot-scale">拍攝人數 / 活動規模</label>
+                                    <input class="form-control" id="shoot-scale" name="shootScale" type="text"
+                                        placeholder="例如：個人 / 情侶 2 人 / 約 50 人活動 / 劇組 15 人" />
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- 區塊 C：預算、交件與需求細節 -->
+                        <fieldset class="form-fieldset">
+                            <legend class="form-legend">03 / 預算、交件與詳細需求</legend>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label class="form-label" for="budget-range">預算區間</label>
+                                    <select class="form-control" id="budget-range" name="budgetRange">
+                                        <option value="待討論報價">待討論報價</option>
+                                        <option value="3,000 元以下">3,000 元以下</option>
+                                        <option value="3,000 – 6,000 元">3,000 – 6,000 元</option>
+                                        <option value="6,000 – 12,000 元">6,000 – 12,000 元</option>
+                                        <option value="12,000 – 25,000 元">12,000 – 25,000 元</option>
+                                        <option value="25,000 元以上">25,000 元以上</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="rush-delivery">急件需求</label>
+                                    <select class="form-control" id="rush-delivery" name="rushDelivery">
+                                        <option value="一般交件（依約定天數雲端交付）">一般交件（依約定天數雲端交付）</option>
+                                        <option value="當日 / 隔日快傳（需急件加價）">當日 / 隔日快傳（需急件加價）</option>
+                                        <option value="指定期限提前交件（需急件加價）">指定期限提前交件（需急件加價）</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="delivery-date">期望交件日期（選填）</label>
+                                    <input class="form-control" id="delivery-date" name="deliveryDate" type="date" />
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="reference-url">風格參考連結（選填）</label>
+                                    <input class="form-control" id="reference-url" name="referenceUrl" type="url"
+                                        placeholder="https://（Pinterest、IG 或雲端資料夾）" />
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <span class="form-label">預期用途（可複選）</span>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="usage" value="個人紀念 / 社群分享" />
+                                            個人紀念 / 社群分享
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="usage" value="品牌宣傳 / 行銷" />
+                                            品牌宣傳 / 行銷
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="usage" value="新聞稿 / 媒體發布" />
+                                            新聞稿 / 媒體發布
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="usage" value="劇照 / 影展投件" />
+                                            劇照 / 影展投件
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="usage" value="履歷 / 形象使用" />
+                                            履歷 / 形象使用
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="usage" value="其他" />
+                                            其他
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label class="checkbox-option">
+                                        <input type="checkbox" name="rawRequest" value="是" />
+                                        除雲端高解析 JPG 外，想另外詢問原檔或其他交付格式（需事前確認報價）
+                                    </label>
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label class="form-label" for="project-notes">詳細需求與備註說明</label>
+                                    <textarea class="form-control form-textarea" id="project-notes" name="projectNotes"
+                                        placeholder="可補充活動流程、必拍畫面、妝髮／服裝準備情形、是否需評估跨縣市車馬費，或其他想事先確認的報價問題。"></textarea>
+                                </div>
+
+                                <div class="form-group form-group--full">
+                                    <label class="checkbox-option">
+                                        <input id="agree-terms" name="agreeTerms" type="checkbox" required
+                                            data-field-label="相關須知確認" />
+                                        <span>
+                                            我已閱讀並了解「雲端交件、急件加價、報價事先確認」等須知 <span class="form-required" aria-hidden="true">*</span>
+                                        </span>
+                                    </label>
+                                    <p class="form-error" data-error-for="agree-terms" role="alert"></p>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <div class="form-submit-row">
+                            <button class="btn btn-primary" type="submit">產生詢價摘要</button>
+                            <button class="btn btn-ghost" type="reset">重設欄位</button>
+                        </div>
+                    </form>
+
+                    <!-- 送出後確認摘要回饋 -->
+                    <div class="form-feedback" data-inquiry-feedback hidden aria-live="polite">
+                        <p class="section-kicker">INQUIRY SUMMARY</p>
+                        <h3 class="term-title">詢價摘要已產生，請確認內容</h3>
+                        <p class="term-desc">
+                            因本網站為靜態網頁，請點擊下方按鈕以 Email 寄送或複製摘要傳至 LINE（ID: mandy940501），我會盡快確認檔期並回覆明確報價。
+                        </p>
+                        <dl class="summary-list" data-inquiry-summary></dl>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" data-inquiry-mailto
+                                href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kaiting050117@gmail.com"
+                                target="_blank" rel="noopener noreferrer">
+                                開啟 Email 寄送詢價單
+                            </a>
+                            <button class="btn btn-ghost" type="button" data-inquiry-copy>
+                                複製詢價摘要
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand-logo" href="./index.html">
+                        <span class="brand-name">KT.jpg</span>
+                        <span class="brand-sub">Photography Archive</span>
+                    </a>
+                    <p class="footer-brand-desc">
+                        攝影服務，歡迎詢問
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="footer-heading">委託與聯繫</h2>
+                    <ul class="footer-links">
+                        <li><a href="mailto:kaiting050117@gmail.com">kaiting050117@gmail.com</a></li>
+                        <li><span>服務地區：台灣各地（可依專案協調）</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 KT.jpg 作品集. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
