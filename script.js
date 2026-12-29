@@ -67,17 +67,38 @@
         {
           id: "club-slay-cup",
           title: "世新熱舞社嗜酒杯側拍",
-          photos: ["", "", "", "", ""]
+          cover: "./images/inIG.jpg",
+          photos: [
+            "./images/mVk.jpg",
+            "./images/9q9.jpg",
+            "./images/Ek.jpg",
+            "./images/ZQq.jpg",
+            "./images/7m.jpg"
+          ]
         },
         {
           id: "club-ch12",
           title: "世新公廣系畢製《第十二臺》形象片",
-          photos: ["", "", "", "", ""]
+          cover: "./images/DSC01530.JPG",
+          photos: [
+            "./images/DSC01296.JPG",
+            "./images/DSC01632.JPG",
+            "./images/DSC01676.JPG",
+            "./images/DSC01887.JPG",
+            "./images/DSC01321.JPG"
+          ]
         },
         {
           id: "club-rtf-113-camp",
           title: "世新廣電113宿營",
-          photos: ["", "", "", "", ""]
+          cover: "./images/DSC01997.JPG",
+          photos: [
+            "./images/DSC05112.JPG",
+            "./images/DSC03606.JPG",
+            "./images/DSC02811.JPG",
+            "./images/DSC02860.JPG",
+            "./images/DSC04141.JPG"
+          ]
         }
       ]
     },
@@ -138,12 +159,26 @@
     "solo-portrait": {
       categoryLabel: "情侶/個人寫真",
       title: "個人寫真",
-      directPhotos: ["", "", "", "", ""]
+      cover: "./images/IMG_1211-3.PNG",
+      directPhotos: [
+        "./images/IMG_7343.JPG",
+        "./images/IMG_7337.JPG",
+        "./images/%E6%9C%AA%E5%91%BD%E5%90%8D-22%5D-1.JPG",
+        "./images/DSCF4476.JPG",
+        "./images/112%202.JPG"
+      ]
     },
     "couple-portrait": {
       categoryLabel: "情侶/個人寫真",
       title: "情侶日常寫真",
-      directPhotos: ["", "", "", "", ""]
+      cover: "./images/DSC02481%202.JPG",
+      directPhotos: [
+        "./images/DSC02305.jpg",
+        "./images/DSC02319%202.JPG",
+        "./images/DSC02433.jpg",
+        "./images/DSC02517.jpg",
+        "./images/DSC02698.jpg"
+      ]
     },
     "film-stills": {
       categoryLabel: "劇組劇照/側拍",
@@ -152,6 +187,7 @@
         {
           id: "stills-little-days",
           title: "《小日子》劇照",
+          cover: "./images/%E7%B7%A8%E5%B0%8E%20%E6%9E%97%E5%BD%A5%E4%B8%9E.JPG",
           photos: [
             "./images/DSC07667.JPG",
             "./images/DSC08181.JPG",
@@ -163,22 +199,59 @@
         {
           id: "stills-happiness",
           title: "《幸福了，然後呢？》劇照",
-          photos: ["", "", "", "", ""]
+          photos: [
+            "./images/DSC07410-2.jpg",
+            "./images/DSC06910-2.jpg"
+          ]
         },
         {
           id: "stills-lycoris",
           title: "《莉可麗絲》劇照",
-          photos: ["", "", "", "", ""]
+          cover: "./images/DSC03688-2.jpg",
+          photos: [
+            "./images/DSC03307.jpg",
+            "./images/DSC01670-2.jpg",
+            "./images/DSC01601-2.jpg",
+            "./images/DSC01316-2.jpg",
+            "./images/DSC04024.jpg"
+          ]
         },
         {
           id: "stills-genz",
           title: "《Z世代交戰守則》劇照",
-          photos: ["", "", "", "", ""]
+          cover: "./images/DSC00902.JPG",
+          photos: [
+            "./images/DSC00403.jpg",
+            "./images/DSC00771.jpg",
+            "./images/DSC00828.jpg",
+            "./images/DSC00881.JPG",
+            "./images/DSC01009.JPG"
+          ]
         },
         {
           id: "stills-cowboy",
           title: "《牛仔俱樂部》劇照",
-          photos: ["", "", "", "", ""]
+          cover: "./images/IMG_3989.JPG",
+          photos: [
+            "./images/IMG_4011.JPG",
+            "./images/IMG_3992.JPG",
+            "./images/IMG_3937.JPG",
+            "./images/5-IMG_7235.jpg",
+            "./images/2-IMG_7238.jpg"
+          ]
+        },
+        {
+          id: "stills-no-replay",
+          title: "《無法重播》劇照",
+          cover: "./images/DSC08963.JPG",
+          coverPosition: "75% center",
+          photos: [
+            "./images/DSC08569.JPG",
+            "./images/DSC08984.JPG",
+            "./images/DSC09198.JPG",
+            "./images/DSC09597.JPG",
+            "./images/DSC09154.JPG"
+          ]
         }
       ]
     },
@@ -189,7 +262,14 @@
         {
           id: "bts-little-days",
           title: "《小日子》側拍",
-          photos: ["", "", "", "", ""]
+          cover: "./images/269-DSC08648.jpg",
+          photos: [
+            "./images/53-DSC07385.jpg",
+            "./images/191-DSC08011.jpg",
+            "./images/229-DSC08359.jpg",
+            "./images/263-DSC08634.jpg",
+            "./images/290-.jpg"
+          ]
         },
         {
           id: "bts-happiness",
@@ -205,17 +285,39 @@
         {
           id: "bts-lycoris",
           title: "《莉可麗絲》側拍",
-          photos: ["", "", "", "", ""]
+          cover: "./images/DSC01172-2.jpg",
+          photos: [
+            "./images/DSC00750.jpg",
+            "./images/DSC00812.jpg",
+            "./images/DSC03197-2.jpg",
+            "./images/DSC02027.jpg",
+            "./images/DSC02715-2.jpg"
+          ]
         },
         {
           id: "bts-genz",
           title: "《Z世代交戰守則》側拍",
-          photos: ["", "", "", "", ""]
+          cover: "./images/DSC00623.JPG",
+          photos: [
+            "./images/DSC00449.jpg",
+            "./images/DSC00824.jpg",
+            "./images/DSC01056.jpg",
+            "./images/DSC01069.jpg",
+            "./images/DSC00006.jpg"
+          ]
         },
         {
           id: "bts-cowboy",
           title: "《牛仔俱樂部》側拍",
-          photos: ["", "", "", "", ""]
+          cover: "./images/85-IMG_7148.jpg",
+          coverPosition: "75% center",
+          photos: [
+            "./images/IMG_3890.JPG",
+            "./images/IMG_3887.JPG",
+            "./images/75-IMG_7159.jpg",
+            "./images/81-IMG_7153.jpg",
+            "./images/IMG_3799.JPG"
+          ]
         }
       ]
     }
@@ -243,6 +345,7 @@
     const lightboxClose = document.querySelector("[data-lightbox-close]");
     let lightboxPhotos = [];
     let lightboxTitle = "";
+    let lightboxTotal = 5;
     let lightboxIndex = 0;
 
     function updateLightbox() {
@@ -254,16 +357,22 @@
       lightboxImg.setAttribute("alt", lightboxTitle + " — 第 " + (current.slot + 1) + " 張");
       if (lightboxCaption) {
         lightboxCaption.textContent =
-          lightboxTitle + "（" + String(current.slot + 1).padStart(2, "0") + " / 05）";
+          lightboxTitle +
+          "（" +
+          String(current.slot + 1).padStart(2, "0") +
+          " / " +
+          String(lightboxTotal).padStart(2, "0") +
+          "）";
       }
     }
 
-    function openLightbox(photos, title, index) {
+    function openLightbox(photos, title, index, total) {
       if (!lightbox || !photos.length) {
         return;
       }
       lightboxPhotos = photos;
       lightboxTitle = title;
+      lightboxTotal = total || photos.length;
       lightboxIndex = index;
       updateLightbox();
       lightbox.hidden = false;
@@ -365,8 +474,9 @@
       }
 
       const photos = (item ? item.photos : group.directPhotos) || ["", "", "", "", ""];
+      const totalSlots = photos.length || 5;
       const normalized = [];
-      for (let i = 0; i < 5; i += 1) {
+      for (let i = 0; i < totalSlots; i += 1) {
         normalized.push(photos[i] || "");
       }
 
@@ -405,7 +515,8 @@
       normalized.forEach(function (src, idx) {
         const slot = document.createElement("figure");
         slot.className = "gallery-slot";
-        const numText = String(idx + 1).padStart(2, "0") + " / 05";
+        const numText =
+          String(idx + 1).padStart(2, "0") + " / " + String(totalSlots).padStart(2, "0");
 
         if (src) {
           const btn = document.createElement("button");
@@ -423,7 +534,7 @@
               return entry.slot === idx;
             });
             if (lbIdx !== -1) {
-              openLightbox(activeImages, title, lbIdx);
+              openLightbox(activeImages, title, lbIdx, totalSlots);
             }
           });
           slot.appendChild(btn);
@@ -495,6 +606,9 @@
           const img = document.createElement("img");
           img.src = coverSrc;
           img.alt = item.title;
+          if (item.coverPosition) {
+            img.style.objectPosition = item.coverPosition;
+          }
           media.appendChild(img);
         } else {
           const placeholder = document.createElement("div");
@@ -506,7 +620,7 @@
 
           const count = document.createElement("span");
           count.className = "work-cover-count";
-          count.textContent = "5 張照片";
+          count.textContent = item.photos.length + " 張照片";
 
           placeholder.appendChild(code);
           placeholder.appendChild(count);
@@ -526,7 +640,7 @@
 
         const action = document.createElement("span");
         action.className = "work-meta-action";
-        action.textContent = "點擊查看 5 張照片 →";
+        action.textContent = "點擊查看 " + item.photos.length + " 張照片 →";
 
         body.appendChild(cat);
         body.appendChild(title);

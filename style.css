@@ -527,6 +527,17 @@ button {
     transition: transform var(--transition-base);
 }
 
+.work-media--split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background-color: var(--bg-surface);
+}
+
+.work-media--split img {
+    min-height: 0;
+}
+
 .work-card:hover .work-media img {
     transform: scale(1.03);
 }
@@ -566,6 +577,33 @@ button {
     flex: 0 0 auto;
     padding: 1.25rem 1.35rem;
     gap: 0.35rem;
+}
+
+.work-card--has-bg {
+    aspect-ratio: 1 / 1;
+    justify-content: flex-end;
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(20, 17, 18, 0.12) 0%,
+            rgba(20, 17, 18, 0.48) 55%,
+            rgba(20, 17, 18, 0.86) 100%
+        ),
+        var(--cover-bg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.work-card--has-bg .work-body {
+    flex: 0 0 auto;
+    padding: 1.35rem 1.35rem 1.4rem;
+    gap: 0.35rem;
+    background: transparent;
+}
+
+.work-card--has-bg .work-meta-action {
+    color: rgba(242, 237, 238, 0.88);
 }
 
 .work-card--compact .contact-actions {
